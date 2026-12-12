@@ -140,8 +140,8 @@ github.com/kainonly/collector/v3 v3.3.0 h1:P/sCcTGan/F5OwQRuN87kcF1P1Bl1yxa5e22j
 github.com/kainonly/collector/v3 v3.3.0/go.mod h1:viDiX4UAjJ7gGZn4a4oKqixCiDwLpciwB7zd+33sQ3c=
 github.com/kainonly/go v1.0.3 h1:xEons/1/fG6+zqYLvEY6sHarPbcEqPdvU9w8YfPjYfQ=
 github.com/kainonly/go v1.0.3/go.mod h1:2lZcRkhTTRYaiLsRle0PJuLr6ZZKAf3CbwPuVx7mTtc=
-github.com/klauspost/compress v1.20.0 h1:a3C1ke2ohxFymNlb2HWAHjDeKCI90scRskErZkR0ezA=
-github.com/klauspost/compress v1.20.0/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
+github.com/klauspost/compress v1.20.2 h1:v5tiZvm1KGLyg5d5oXdXe3lsSPrbEUiKoXGia//I7Qo=
+github.com/klauspost/compress v1.20.2/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/klauspost/cpuid/v2 v2.0.9/go.mod h1:FInQzS24/EEf25PyTYn52gqo7WaD8xa0213Md/qVLRg=
 github.com/klauspost/cpuid/v2 v2.4.0 h1:S6Hrbc7+ywsr0r+RLapfGBHfyefhCTwEh3A0tV913Dw=
 github.com/klauspost/cpuid/v2 v2.4.0/go.mod h1:19jmZ9mjzoF//ddRSUsv0zfBTJWh3QJh9FNxZTMrGxU=
